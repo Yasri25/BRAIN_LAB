@@ -906,6 +906,23 @@
   }
   $("resendVerificationBtn").onclick=resendVerificationEmail;
   $("backToLoginFromVerification").onclick=openLoginFromLanding;
+  async function signInWithGoogle() {
+  if (!sb) {
+    showError("loginError", "Supabase is not configured.");
+    return;
+  }
+
+  const { error } = await sb.auth.signInWithOAuth({
+    provider: "google",
+    options: {
+      redirectTo: "https://yasri25.github.io/BRAIN_LAB/"
+    }
+  });
+
+  if (error) {
+    showError("loginError", error.message);
+  }
+}
   async function signIn(){
     const email=$("loginEmail").value.trim();
     const password=$("loginPassword").value;
