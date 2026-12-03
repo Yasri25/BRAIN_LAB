@@ -583,7 +583,12 @@
     .google-btn img{width:19px;height:19px}
 
 </style>
-  <!-- Add Google Search Console verification meta tag here after ownership verification -->
+  <style>
+    .bl-legal-links{display:flex;flex-wrap:wrap;gap:14px}
+    .bl-legal-links a{font-size:11px;color:#68718f;text-decoration:none}
+    .bl-legal-links a:hover{text-decoration:underline;color:#343e7b}
+    @media(max-width:600px){.bl-legal-links{width:100%;gap:12px}}
+  </style>
 </head>
 <body>
   <main id="landingScreen" class="landing-wrap">
@@ -647,7 +652,17 @@
     <section class="bl-resources" id="landing-resources"><div class="bl-section-heading"><span class="bl-eyebrow">KEEP DISCOVERING</span><h2>Useful resources for <em>curious minds.</em></h2><p>Explore learning platforms and find materials to support your studies.</p></div><div class="bl-resource-grid"><a href="https://www.slideshare.net/" target="_blank" rel="noopener"><span>↗</span><b>SlideShare</b><small>Presentations and ideas</small></a><a href="https://www.studocu.com/" target="_blank" rel="noopener"><span>↗</span><b>Studocu</b><small>Study notes and materials</small></a><a href="https://alison.com/" target="_blank" rel="noopener"><span>↗</span><b>Alison</b><small>Online learning courses</small></a><a href="https://classroom.google.com/" target="_blank" rel="noopener"><span>↗</span><b>Google Classroom</b><small>Learning and classwork</small></a></div></section>
 
     <section class="bl-cta"><div><span class="bl-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to take charge of your learning?</h2><p>Create your account and bring your academic journey into focus.</p></div><button type="button" class="bl-cta-button" id="landingCtaStart">Get started for free <span>→</span></button></section>
-    <footer class="bl-footer"><a class="bl-logo" href="#home">BRAIN<span>LAB</span><i>•</i></a><span>Learn with purpose. Make progress visible.</span><small>© 2026 BRAIN LAB</small></footer>
+    <footer class="bl-footer">
+      <a class="bl-logo" href="#home">BRAIN<span>LAB</span><i>•</i></a>
+      <span>Learn with purpose. Make progress visible.</span>
+      <nav class="bl-legal-links" aria-label="Legal and support links">
+        <a href="about.html">About</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <small>© 2026 BRAIN LAB</small>
+    </footer>
   </main>
 
   <section id="authScreen" class="auth-wrap hidden">
