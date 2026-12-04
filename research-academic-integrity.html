@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#343e7b">
+
+  <title>Research & Academic Integrity | Brain Lab</title>
+  <meta name="description" content="Explore research support, academic source evaluation, referencing guidance and responsible academic writing with Brain Lab.">
+
+  <link rel="canonical" href="https://yasri25.github.io/BRAIN_LAB/research-academic-integrity.html">
+
+  <style>
+    :root {
+      --navy: #343e7b;
+      --ink: #343e7b;
+      --muted: #68718f;
+      --line: #e5e4e4;
+      --bg: #fefefe;
+      --soft: #f3f4f8;
+      --orange: #f69b63;
+      --green: #59bd93;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--navy);
+      overflow-wrap: anywhere;
+    }
+
+    header, main, footer {
+      width: min(1000px, calc(100% - 36px));
+      margin: auto;
+    }
+
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font: bold 22px Arial, sans-serif;
+      color: var(--navy);
+      text-decoration: none;
+      letter-spacing: .4px;
+    }
+
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font: 14px Arial, sans-serif;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+    }
+
+    main {
+      padding: 54px 0 70px;
+    }
+
+    .eyebrow {
+      color: var(--green);
+      font: bold 12px Arial, sans-serif;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      max-width: 760px;
+      font-size: clamp(36px, 6vw, 58px);
+      margin: 14px 0;
+    }
+
+    h2 {
+      font-size: clamp(25px, 4vw, 34px);
+      margin: 0 0 14px;
+    }
+
+    h3 {
+      font-size: 21px;
+      margin: 0 0 10px;
+    }
+
+    p, li {
+      font-size: 17px;
+    }
+
+    .hero {
+      padding: 25px 0 40px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 19px;
+    }
+
+    .tagline {
+      color: var(--navy);
+      font: bold 13px Arial, sans-serif;
+      letter-spacing: 1px;
+      margin-top: 24px;
+    }
+
+    .section {
+      margin-top: 48px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 24px;
+      background: #fff;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .number {
+      display: inline-flex;
+      width: 34px;
+      height: 34px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9px;
+      background: var(--soft);
+      color: var(--navy);
+      font: bold 14px Arial, sans-serif;
+      margin-bottom: 16px;
+    }
+
+    .notice {
+      background: var(--soft);
+      border-left: 4px solid var(--orange);
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-top: 24px;
+    }
+
+    .notice p {
+      margin: 6px 0 0;
+    }
+
+    .steps {
+      padding-left: 24px;
+    }
+
+    .steps li {
+      padding: 6px 0;
+    }
+
+    .cta {
+      margin-top: 50px;
+      padding: 30px;
+      border-radius: 14px;
+      background: var(--navy);
+      color: white;
+    }
+
+    .cta h2 {
+      color: white;
+    }
+
+    .cta p {
+      color: #e5e4e4;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 11px 19px;
+      background: var(--orange);
+      color: #252b50;
+      border-radius: 7px;
+      text-decoration: none;
+      font: bold 14px Arial, sans-serif;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 34px;
+      color: var(--muted);
+      font: 13px Arial, sans-serif;
+    }
+
+    footer a {
+      margin-right: 14px;
+    }
+
+    @media (max-width: 650px) {
+      main {
+        padding-top: 34px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      p, li {
+        font-size: 16px;
+      }
+
+      .cta {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="brand" href="index.html">BRAIN LAB</a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="privacy-policy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="eyebrow">Research • Learning • Integrity</div>
+
+    <h1>Research with purpose. Write with integrity.</h1>
+
+    <p>
+      Brain Lab is expanding its academic support resources to help
+      students explore ideas, organise research, evaluate information
+      and develop responsible academic writing habits.
+    </p>
+
+    <div class="tagline">
+      LEARN WITH PURPOSE. RESEARCH WITH INTEGRITY.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Explore Research Support</h2>
+
+    <p class="section-intro">
+      Build better research habits through tools and guidance designed
+      to support your academic journey.
+    </p>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="number">01</div>
+        <h3>Research Discovery</h3>
+        <p>
+          Explore research topics, develop useful research questions
+          and learn how to locate relevant academic information.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="number">02</div>
+        <h3>Research Organisation</h3>
+        <p>
+          Organise research notes, key findings, source details
+          and project materials in a structured way.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="number">03</div>
+        <h3>Referencing Guidance</h3>
+        <p>
+          Understand how to acknowledge sources, cite other people's
+          ideas and build responsible referencing habits.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="number">04</div>
+        <h3>Plagiarism Awareness</h3>
+        <p>
+          Learn about text similarity, quotation, paraphrasing,
+          source acknowledgement and academic integrity.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>A Better Research Process</h2>
+
+    <p class="section-intro">
+      Good research is more than collecting information. It requires
+      careful thinking, reliable sources and responsible writing.
+    </p>
+
+    <ol class="steps">
+      <li><strong>Define your research question.</strong> Understand what you want to investigate.</li>
+      <li><strong>Find and evaluate sources.</strong> Consider relevance, credibility and accuracy.</li>
+      <li><strong>Organise your findings.</strong> Keep clear notes and record source information.</li>
+      <li><strong>Write responsibly.</strong> Use your own understanding and acknowledge borrowed ideas.</li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>Academic Integrity Matters</h2>
+
+    <p>
+      Academic integrity means being honest and responsible in your
+      learning and research. Students should acknowledge the work of
+      others, distinguish their own ideas from sourced information
+      and follow their institution's academic rules.
+    </p>
+
+    <div class="notice">
+      <strong>Important feature update</strong>
+      <p>
+        Brain Lab's dedicated plagiarism and text-similarity checker
+        is currently under development. It is not yet available and
+        this page does not generate plagiarism scores or certify that
+        submitted work is plagiarism-free.
+      </p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Make Progress Visible.</h2>
+    <p>
+      Keep learning, build your research skills and develop
+      responsible academic habits with Brain Lab.
+    </p>
+    <a href="index.html">Return to Brain Lab</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>Brain Lab — Learn with Purpose. Research with Integrity.</p>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="privacy-policy.html">Privacy</a>
+  <a href="terms.html">Terms</a>
+  <a href="contact.html">Contact</a>
+</footer>
+
+</body>
+</html>
