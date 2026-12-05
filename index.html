@@ -581,7 +581,72 @@
     .google-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;padding:13px;margin-top:12px;background:#fff;border:1px solid #e5e4e4;border-radius:10px;color:#343e7b;font-weight:700;cursor:pointer;transition:background .2s}
     .google-btn:hover{background:#f7f7f9}
     .google-btn img{width:19px;height:19px}
-
+/* Brain Lab – Research & Academic Integrity */
+.bl-research{
+  padding:65px 5.5%;
+  background:#f3f4fa;
+}
+.bl-research-inner{
+  max-width:1080px;
+  margin:auto;
+  padding:35px;
+  background:#fff;
+  border:1px solid #e9eaf1;
+  border-radius:16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+.bl-research-copy{max-width:650px}
+.bl-research h2{
+  color:#252d55;
+  font-size:clamp(25px,3vw,35px);
+  margin:13px 0;
+}
+.bl-research h2 em{
+  color:#f69b63;
+  font-style:normal;
+}
+.bl-research p{
+  color:#78809a;
+  font-size:13px;
+  line-height:1.8;
+}
+.bl-research-points{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:18px;
+}
+.bl-research-points span{
+  background:#f0f1f8;
+  color:#343e7b;
+  padding:8px 11px;
+  border-radius:7px;
+  font-size:11px;
+  font-weight:700;
+}
+.bl-research-button{
+  display:inline-block;
+  flex-shrink:0;
+  padding:14px 18px;
+  border-radius:8px;
+  background:#343e7b;
+  color:#fff;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:700;
+}
+.bl-research-button:hover{background:#4c5797}
+@media(max-width:650px){
+  .bl-research{padding:45px 20px}
+  .bl-research-inner{
+    padding:25px;
+    align-items:flex-start;
+    flex-direction:column;
+  }
+}
 </style>
   <style>
     .bl-legal-links{display:flex;flex-wrap:wrap;gap:14px}
@@ -651,7 +716,33 @@
 
     <section class="bl-resources" id="landing-resources"><div class="bl-section-heading"><span class="bl-eyebrow">KEEP DISCOVERING</span><h2>Useful resources for <em>curious minds.</em></h2><p>Explore learning platforms and find materials to support your studies.</p></div><div class="bl-resource-grid"><a href="https://www.slideshare.net/" target="_blank" rel="noopener"><span>↗</span><b>SlideShare</b><small>Presentations and ideas</small></a><a href="https://www.studocu.com/" target="_blank" rel="noopener"><span>↗</span><b>Studocu</b><small>Study notes and materials</small></a><a href="https://alison.com/" target="_blank" rel="noopener"><span>↗</span><b>Alison</b><small>Online learning courses</small></a><a href="https://classroom.google.com/" target="_blank" rel="noopener"><span>↗</span><b>Google Classroom</b><small>Learning and classwork</small></a></div></section>
 
-    <section class="bl-cta"><div><span class="bl-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to take charge of your learning?</h2><p>Create your account and bring your academic journey into focus.</p></div><button type="button" class="bl-cta-button" id="landingCtaStart">Get started for free <span>→</span></button></section>
+    <section class="bl-cta">
+      <section class="bl-research">
+  <div class="bl-research-inner">
+    <div class="bl-research-copy">
+      <span class="bl-eyebrow">RESEARCH WITH INTEGRITY</span>
+
+      <h2>Think deeper. Research <em>better.</em></h2>
+
+      <p>
+        Develop responsible research habits, discover useful academic
+        resources, understand referencing, and learn how to maintain
+        academic integrity throughout your studies.
+      </p>
+
+      <div class="bl-research-points">
+        <span>Research Discovery</span>
+        <span>Referencing Guidance</span>
+        <span>Plagiarism Awareness</span>
+      </div>
+    </div>
+
+    <a href="research-academic-integrity.html"
+       class="bl-research-button">
+      Explore Research Guide →
+    </a>
+  </div>
+</section><div><span class="bl-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to take charge of your learning?</h2><p>Create your account and bring your academic journey into focus.</p></div><button type="button" class="bl-cta-button" id="landingCtaStart">Get started for free <span>→</span></button></section>
     <footer class="bl-footer">
       <a class="bl-logo" href="#home">BRAIN<span>LAB</span><i>•</i></a>
       <span>Learn with purpose. Make progress visible.</span>
