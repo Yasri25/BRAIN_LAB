@@ -793,6 +793,7 @@
         <button data-section="goals"><span class="ico">◎</span>Goals</button>
          <button data-section="resources"><span class="ico">▧</span>Academic resources</button>
         <button data-section="researchHub"><span class="ico">⌕</span>Research Hub</button>
+        <button data-section="knowledgeCenter"><span class="ico">✦</span>Knowledge Center</button>
         <button data-section="admin" id="adminNavBtn" class="hidden"><span class="ico">⚙</span>Admin Dashboard</button>
       </nav>
       <div class="side-bottom">Personal academic workspace<br>Version 0.1 · MVP</div>
@@ -1347,7 +1348,9 @@
   }
   $("adminRefresh").onclick=loadAdminDashboard;
 
-  function go(section){if(section==="admin"&&!isCurrentUserAdmin){toast("Administrator access required.");return}document.querySelectorAll(".section").forEach(x=>x.classList.remove("active"));document.querySelector(`.section#${CSS.escape(section)}`).classList.add("active");document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.section===section));$("pageTitle").textContent=({overview:"Overview",courses:"My courses",tasks:"My tasks",planner:"Study planner",goals:"Academic goals",resources:"Academic resources",researchHub:"Research Hub",admin:"Admin Dashboard"})[section]||"Brain Lab";if(section==="admin")loadAdminDashboard()}
+  function go(section){ if(section==="knowledgeCenter"){
+    window.location.href="knowledge-center.html";
+    return;    if(section==="knowledgeCenter"){         window.location.href="knowledge-center.html";         return;     }      if(section==="admin"&&!isCurrentUserAdmin){toast("Administrator access required.");return}document.querySelectorAll(".section").forEach(x=>x.classList.remove("active"));document.querySelector(`.section#${CSS.escape(section)}`).classList.add("active");document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.section===section));$("pageTitle").textContent=({overview:"Overview",courses:"My courses",tasks:"My tasks",planner:"Study planner",goals:"Academic goals",resources:"Academic resources",researchHub:"Research Hub",admin:"Admin Dashboard"})[section]||"Brain Lab";if(section==="admin")loadAdminDashboard()}
 
   // Research Hub internal tabs
   document.querySelectorAll("[data-research-tab]").forEach(button=>{
